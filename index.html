@@ -92,6 +92,12 @@ h1 { font-family: var(--display); font-weight: 800; font-size: 28px; line-height
   animation: ping 1.8s cubic-bezier(0, 0, .2, 1) infinite;
 }
 @keyframes ping { 75%, 100% { transform: scale(2.4); opacity: 0; } }
+.fit { background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 12px; }
+.fit ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.4; }
+.fit li { display: flex; gap: 10px; align-items: flex-start; }
+.fit li svg { flex: none; width: 20px; height: 20px; color: var(--accent); margin-top: 0; }
+.fit .more { align-self: center; color: var(--accent); font-weight: 600; font-size: 15px; text-decoration: none; padding: 4px 8px; }
+.fit .more:hover { text-decoration: underline; }
 .feature .note { margin: 0; font-size: 13.5px; line-height: 1.4; text-align: center; opacity: 0.9; text-wrap: balance; }
 
 section { display: flex; flex-direction: column; gap: 10px; }
@@ -155,6 +161,20 @@ a:focus-visible { outline: 3px solid var(--tag); outline-offset: 3px; }
     </a>
     <p class="note">Atendo poucos pets por semana pra conseguir acompanhar cada um de perto.</p>
   </div>
+
+  <section>
+    <h3>Para quem é a Consultoria</h3>
+    <div class="fit">
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Seu pet tem uma condição que pede dieta especial: rim, fígado, alergia ou sobrepeso</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Você já trocou de ração várias vezes e nada resolveu</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Você quer começar a alimentação natural, mas com segurança</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Seu cão ou gato está ficando idoso e a alimentação precisa acompanhar</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Você quer um plano feito pro seu pet, não uma tabela genérica da internet</span></li>
+      </ul>
+      <a class="more" href="https://wa.me/5511976162053?text=Oi%2C%20Dr.%20Vinicius!%20Quero%20garantir%20uma%20vaga%20na%20Consultoria%20Nutricional%20Online.">Me identifiquei, quero minha vaga →</a>
+    </div>
+  </section>
 
   <section>
     <h3>Guias práticos</h3>
