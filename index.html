@@ -80,6 +80,19 @@ h1 { font-family: var(--display); font-weight: 800; font-size: 28px; line-height
   padding: 14px 16px; border-radius: 14px; font-size: 16px;
 }
 .feature .btn svg { width: 18px; height: 18px; }
+.feature .top { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.scarce {
+  display: inline-flex; align-items: center; gap: 7px; flex: none;
+  background: var(--tag); color: var(--tag-ink); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.04em; text-transform: uppercase; padding: 5px 11px 5px 9px; border-radius: 999px;
+}
+.scarce .dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #D2452B; }
+.scarce .dot::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%; background: #D2452B;
+  animation: ping 1.8s cubic-bezier(0, 0, .2, 1) infinite;
+}
+@keyframes ping { 75%, 100% { transform: scale(2.4); opacity: 0; } }
+.feature .note { margin: 0; font-size: 13.5px; line-height: 1.4; text-align: center; opacity: 0.9; text-wrap: balance; }
 
 section { display: flex; flex-direction: column; gap: 10px; }
 section > h3 { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 2px 4px; }
@@ -104,7 +117,7 @@ section > h3 { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase
 footer { text-align: center; color: var(--muted); font-size: 13px; display: flex; flex-direction: column; gap: 2px; }
 
 a:focus-visible { outline: 3px solid var(--tag); outline-offset: 3px; }
-@media (prefers-reduced-motion: reduce) { .link { transition: none; } .link:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .link { transition: none; } .link:hover { transform: none; } .scarce .dot::after { animation: none; } }
 </style>
 
 </head>
@@ -126,17 +139,21 @@ a:focus-visible { outline: 3px solid var(--tag); outline-offset: 3px; }
   </header>
 
   <div class="feature">
-    <span class="eyebrow">Atendimento para qualquer lugar do mundo</span>
+    <div class="top">
+      <span class="scarce"><span class="dot" aria-hidden="true"></span>Vagas limitadas</span>
+      <span class="eyebrow">Atendimento para qualquer lugar do mundo</span>
+    </div>
     <h2>Consultoria Nutricional Online</h2>
     <ul>
       <li>Videochamada com avaliação individual do seu pet</li>
       <li>Plano nutricional completo por escrito: ração, alimentação natural ou as duas</li>
       <li>30 dias de acompanhamento pelo WhatsApp</li>
     </ul>
-    <a class="btn" href="https://wa.me/5511976162053?text=Oi%2C%20Dr.%20Vinicius!%20Quero%20saber%20mais%20sobre%20a%20Consultoria%20Nutricional%20Online.">
+    <a class="btn" href="https://wa.me/5511976162053?text=Oi%2C%20Dr.%20Vinicius!%20Quero%20garantir%20uma%20vaga%20na%20Consultoria%20Nutricional%20Online.">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8.2 19z"/></svg>
-      Agendar pelo WhatsApp
+      Garantir minha vaga
     </a>
+    <p class="note">Atendo poucos pets por semana pra conseguir acompanhar cada um de perto.</p>
   </div>
 
   <section>
